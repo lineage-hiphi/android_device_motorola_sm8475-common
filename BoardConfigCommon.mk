@@ -140,8 +140,10 @@ TARGET_KERNEL_EXT_MODULES += \
     motorola/drivers/moto_f_usbnet \
     motorola/drivers/misc/mmi_sys_temp \
     motorola/drivers/power/smart_pen_charger \
+    motorola/drivers/regulator/dio8015 \
     motorola/drivers/watchdogtest \
     motorola/drivers/regulator/wl2864c \
+    motorola/drivers/regulator/wl2866d \
     motorola/drivers/regulator/wl2868c \
     motorola/drivers/regulator/slg5bm43670 \
     motorola/drivers/sensors \
