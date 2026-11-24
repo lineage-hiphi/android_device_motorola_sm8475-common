@@ -1,0 +1,2 @@
+# Allow Lindroid container Mesa/Qt apps to query QSPM HAL over HwBinder
+hal_client_domain(perspectived, vendor_hal_qspmhal)
